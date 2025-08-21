@@ -5,6 +5,9 @@ import "./movies.css";
 const Movies = () => {
   const [movieList, setMovieList] = useState(movies_data);
 
+  const filterBycategory = (cat) => {
+    setMovieList(movies_data.filter((data) => data.category == cat));
+  };
   return (
     <>
       <div className="navbar">
